@@ -481,16 +481,21 @@ def phab_query(method: str, data: dict, after=None, **kwargs) -> dict:
     return data
 
 
-def get_user_pr_collection(period_data, start_date):
+def get_user_pr_collection(period_data, start_date, end_date=None):
     usernames = get_gh_usernames()
     print(f"Requesting data since: {start_date.strftime('%Y-%m-%d')}")
+    # Without an explicit "to", GitHub counts contributions up to now
+    range_args = f'from: "{start_date.isoformat()}"'
+    if end_date:
+        print(f"Requesting data until: {end_date.strftime('%Y-%m-%d')}")
+        range_args += f', to: "{end_date.isoformat()}"'
     for username in usernames.keys():
-        replacements = {"%USER%": username, "%START%": start_date.isoformat()}
+        replacements = {"%USER%": username, "%RANGE%": range_args}
         try:
             query = """
                 query {
                     user(login: "%USER%") {
-                        contributionsCollection(from: "%START%") {
+                        contributionsCollection(%RANGE%) {
                             pullRequestReviewContributionsByRepository(maxRepositories: 100) {
                                 contributions {
                                     totalCount

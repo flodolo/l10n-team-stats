@@ -29,7 +29,7 @@ def main():
         "repositories": set(),
     }
 
-    get_user_pr_collection(period_data, start_date)
+    get_user_pr_collection(period_data, start_date, end_date)
 
     # Extract data on avg time to review
     pr_stats = defaultdict(lambda: defaultdict(dict))

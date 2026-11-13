@@ -2788,6 +2788,10 @@
       "phab-reviewed": 53
     },
     "2026-10-23": {
+      "github-avg-time-to-review": 35.6,
+      "github-pr-created": 17,
+      "github-repositories": 22,
+      "github-reviews": 48,
       "phab-authored": 3,
       "phab-avg-time-to-review": 35.5,
       "phab-details": {
@@ -5193,6 +5197,15 @@
       "triage": 0.85,
       "triaged": "LR-411, LR-412, LR-413, LR-414, LR-415"
     },
+    "2026-10-23": {
+      "complete": 0.04,
+      "completed": "LR-416, LR-418, LR-419",
+      "deadline": -8.47,
+      "num_completed": 3,
+      "num_triaged": 3,
+      "triage": 0.04,
+      "triaged": "LR-416, LR-418, LR-419"
+    },
     "2026-10-30": {
       "complete": 2.76,
       "completed": "LR-417, LR-420, LR-422, LR-424",
@@ -6472,6 +6485,15 @@
       "num_triaged": 1,
       "triage": 0.0,
       "triaged": "L10NV-418"
+    },
+    "2026-10-23": {
+      "deadline": 1.12,
+      "deliver": 6.98,
+      "delivered": "L10NV-413, L10NV-417, L10NV-419",
+      "num_delivered": 3,
+      "num_triaged": 1,
+      "triage": 0.03,
+      "triaged": "L10NV-419"
     },
     "2026-10-30": {
       "deadline": -0.38,
